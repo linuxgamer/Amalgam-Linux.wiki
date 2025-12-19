@@ -3,6 +3,7 @@
 # Injecting guide
 </div>
 
+
 ## Native protontricks
 1. Install protontricks using commands like: ```sudo dnf install protontricks```
 2. Download [this](https://github.com/adamhlt/DLL-Injector) injector.
@@ -72,5 +73,24 @@ Path is different because tf2 is installed on different drive.
 </div>
 
 
-## If guide has a mistake or you have problems:
+## Running on windows
+Linux fork runs on windows flawlessly! Any injector can be used, but [Xenos](https://github.com/DarthTon/Xenos) is the best one
+
+
+## Injecting on BSD
+Because BSD doesnt have native protontricks and steam, using steam/tf2 in WINE is the only option. Steps would probably be like this:
+1. Download [this](https://github.com/adamhlt/DLL-Injector) injector and put it in ```drive_c``` folder in ```.wine```
+
+2. Install steam using winetricks gui, then install tf2
+
+3. Run tf2 and wine cmd (using winetricks)
+
+4. Inject: ```<injector name> <cheat name> tf_win64.exe```
+
+5. Enable ```Insecure dialog bypass``` option
+
+I dont use BSD, so i could have made some mistakes in this part of guide
+
+
+# If guide has a mistake or you have problems:
 Read this guide again, or make an issue [here](https://github.com/linuxgamer/Amalgam-Linux/issues).
