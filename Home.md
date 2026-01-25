@@ -6,7 +6,7 @@
 
 ## Native protontricks
 1. Install protontricks using commands like: ```sudo dnf install protontricks```
-2. Download [this](https://github.com/adamhlt/DLL-Injector) injector.
+2. Download [this](https://github.com/linuxgamer/DLL-Injector) injector. Use x64 (release) version.
 
 3. **IMPORTANT!** Put both injector and cheat into tf2's prefix. Path:```/home/<your username>/.local/share/Steam/steamapps/compatdata/440/pfx/drive_c/```
 <div align="center">
@@ -35,8 +35,7 @@ Path is different because tf2 is installed on different drive
 
 
 ## Flatpak protontricks (most steps are same)
-1. Download [this](https://github.com/adamhlt/DLL-Injector) injector.
-
+1. Download [this](https://github.com/linuxgamer/DLL-Injector) injector. Use x64 (release) version.
 2. **IMPORTANT!** Put both injector and cheat into tf2's prefix. Path:```/home/<your username>/.local/share/Steam/steamapps/compatdata/440/pfx/drive_c/```
 <div align="center">
 <img alt="1" src="https://github.com/user-attachments/assets/9ceafa64-dbb2-41d4-a42a-1258d96770a8" />
