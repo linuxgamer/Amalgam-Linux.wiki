@@ -106,11 +106,11 @@ I dont use BSD, so i could have made some mistakes in this part of guide.
 # Known problems:
 1. I wont give any support for FreeBSD injection: I never used it [#2](https://github.com/linuxgamer/Amalgam-Linux/issues/2)
 
-2. Injection doesn't work on **gaming distos** (bazzite, cachyOS, etc...): Their optimisations break protontricks and i cant do anything about it, the only solution MAY be using [Prefixer](github.com/wojtmic/prefixer) but i didn test this. [#6](https://github.com/linuxgamer/Amalgam-Linux/issues/6)
+2. Protontricks break: The only solution MAY be using [Prefixer](github.com/wojtmic/prefixer) but i didnt test this. [#6](https://github.com/linuxgamer/Amalgam-Linux/issues/6)
 
-3. Injection can break with flatpak protontricks: Try installing protontricks over pipx, flatpak version of it behaves weirdly [#6](https://github.com/linuxgamer/Amalgam-Linux/issues/6)
+3. Injection can break with flatpak protontricks: Try install protontricks with pipx or your packaging manager, flatpak version of it behaves weirdly [#6](https://github.com/linuxgamer/Amalgam-Linux/issues/6)
 
-Also its a good idea to look at [all issues](https://github.com/linuxgamer/Amalgam-Linux/issues?q=is%3Aissue) if a rendom problem appears, maybe it was already resolved there.
+Also its a good idea to look at [all issues](https://github.com/linuxgamer/Amalgam-Linux/issues?q=is%3Aissue) if a random problem appears, maybe it was already resolved there.
 
 
 ## If guide has a mistake or you have problems:
